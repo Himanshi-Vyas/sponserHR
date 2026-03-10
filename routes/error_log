@@ -1,0 +1,8 @@
+[20-Mar-2025 01:50:50 UTC] PHP Fatal error:  Uncaught Error: Class "Route" not found in /home/globaldesign/public_html/routes/web.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/globaldesign/public_html/routes/web.php on line 27
+[16-Apr-2025 08:23:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/globaldesign/public_html/routes/api.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/globaldesign/public_html/routes/api.php on line 13
